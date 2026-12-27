@@ -2,8 +2,8 @@
  * Shrinks a photo picked on the tablet to a small JPEG data URL (max 480px, ~20-60 KB),
  * so it can live inside the database and be included in every backup.
  */
-const MAX_SIDE = 480;
-const MAX_BYTES = 90_000; // stop lowering quality once the JPEG is below this
+const MAX_SIDE = 320;
+const MAX_BYTES = 30_000; // stop lowering quality once the JPEG is below this
 
 async function loadBitmap(file: File): Promise<{ source: CanvasImageSource; width: number; height: number }> {
     if (typeof createImageBitmap === "function") {
