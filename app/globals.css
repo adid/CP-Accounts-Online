@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+/* CP Five Star Brand Theme */
+:root {
+  /* Brand Colors - CP Five Star Theme */
+  --cp-red-50: #fef2f2;
+  --cp-red-100: #fee2e2;
+  --cp-red-200: #fecaca;
+  --cp-red-300: #fca5a5;
+  --cp-red-400: #f87171;
+  --cp-red-500: #ef4444;
+  --cp-red-600: #dc2626;
+  --cp-red-700: #b91c1c;
+  --cp-red-800: #991b1b;
+  --cp-red-900: #7f1d1d;
+  
+  /* Gold Accent */
+  --cp-gold-50: #fffbeb;
+  --cp-gold-100: #fef3c7;
+  --cp-gold-200: #fde68a;
+  --cp-gold-300: #fcd34d;
+  --cp-gold-400: #fbbf24;
+  --cp-gold-500: #f59e0b;
+  --cp-gold-600: #d97706;
+  --cp-gold-700: #b45309;
+  
+  /* Warm Neutrals */
+  --cp-warm-50: #fafaf9;
+  --cp-warm-100: #f5f5f4;
+  --cp-warm-200: #e7e5e4;
+  --cp-warm-300: #d6d3d1;
+  --cp-warm-400: #a8a29e;
+  --cp-warm-500: #78716c;
+  --cp-warm-600: #57534e;
+  --cp-warm-700: #44403c;
+  --cp-warm-800: #292524;
+  --cp-warm-900: #1c1917;
+  
+  --background: #fafaf9;
+  --foreground: #1c1917;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Theme Tokens */
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --card: #ffffff;
+  --card-foreground: var(--cp-warm-900);
+  --popover: #ffffff;
+  --popover-foreground: var(--cp-warm-900);
+  --primary: var(--cp-red-700);
+  --primary-foreground: #ffffff;
+  --secondary: var(--cp-warm-100);
+  --secondary-foreground: var(--cp-warm-800);
+  --muted: var(--cp-warm-100);
+  --muted-foreground: var(--cp-warm-500);
+  --accent: var(--cp-gold-500);
+  --accent-foreground: var(--cp-warm-900);
+  --destructive: var(--cp-red-600);
+  --destructive-foreground: #ffffff;
+  --success: #16a34a;
+  --success-foreground: #ffffff;
+  --warning: var(--cp-gold-500);
+  --warning-foreground: var(--cp-warm-900);
+  --border: var(--cp-warm-200);
+  --input: transparent;
+  --input-background: var(--cp-warm-50);
+  --input-border: var(--cp-warm-300);
+  --switch-background: var(--cp-warm-300);
+  --ring: var(--cp-red-500);
+  --radius: 0.625rem;
+  
+  /* Sidebar Theme */
+  --sidebar: #ffffff;
+  --sidebar-foreground: var(--cp-warm-700);
+  --sidebar-primary: var(--cp-red-700);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--cp-red-50);
+  --sidebar-accent-foreground: var(--cp-red-700);
+  --sidebar-border: var(--cp-warm-200);
+  --sidebar-ring: var(--cp-red-500);
+  --sidebar-hover: var(--cp-warm-50);
+}
+
+@theme inline {
+  /* Brand Colors */
+  --color-cp-red-50: var(--cp-red-50);
+  --color-cp-red-100: var(--cp-red-100);
+  --color-cp-red-200: var(--cp-red-200);
+  --color-cp-red-500: var(--cp-red-500);
+  --color-cp-red-600: var(--cp-red-600);
+  --color-cp-red-700: var(--cp-red-700);
+  --color-cp-red-800: var(--cp-red-800);
+  --color-cp-gold-50: var(--cp-gold-50);
+  --color-cp-gold-100: var(--cp-gold-100);
+  --color-cp-gold-400: var(--cp-gold-400);
+  --color-cp-gold-500: var(--cp-gold-500);
+  --color-cp-gold-600: var(--cp-gold-600);
+  --color-cp-warm-50: var(--cp-warm-50);
+  --color-cp-warm-100: var(--cp-warm-100);
+  --color-cp-warm-200: var(--cp-warm-200);
+  --color-cp-warm-300: var(--cp-warm-300);
+  --color-cp-warm-500: var(--cp-warm-500);
+  --color-cp-warm-600: var(--cp-warm-600);
+  --color-cp-warm-700: var(--cp-warm-700);
+  --color-cp-warm-800: var(--cp-warm-800);
+  --color-cp-warm-900: var(--cp-warm-900);
+  
+  /* Semantic Colors */
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-input-border: var(--input-border);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Sidebar */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-hover: var(--sidebar-hover);
+}
+
+/* Custom Animations */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.5s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out forwards;
+}
+
+/* Focus Styles */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-cp-red-500 focus:ring-offset-2;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cp-warm-100);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cp-warm-300);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cp-warm-400);
+}
